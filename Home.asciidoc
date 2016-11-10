@@ -1,0 +1,5 @@
+This is EFI Connection's page for keeping track of our projects, etc. Unless you're a member of EFI Connection, chances are there won't be much, if anything of interest in here.
+
+We really just want a project management console. Hopefully this will fit our needs.
+
+-Chris
